@@ -16,7 +16,7 @@ Cette libraire permet l'encryptage de chaines de caractères.
 
 * [[Intégration|Mise en place de codjo-crypto]] dans une application
 * [[Utilisation|Utilisation de codjo-crypto]] du composant
-* Guide utilisateur de l'[[IHM|Guide Utilisateur IHM de codjo-crypto]]
+* Guide utilisateur de l'IHM
 
 ## Utilisation avancée
 
